@@ -69,7 +69,7 @@ python3 market_server.py --build --serve
 
 ## 开发与反馈
 
-修改前请阅读 [贡献说明](CONTRIBUTING.md)、[变更记录](CHANGELOG.md) 和 [许可证范围](LICENSE-SCOPE.md)。当前验证包括 Python 语法检查、前端 JavaScript 语法检查和文档/忽略规则核对；依赖外部行情供应商的完整刷新需要联网，不能用静态检查代替。
+修改前请阅读 [贡献说明](CONTRIBUTING.md)、[变更记录](CHANGELOG.md) 和 [许可证范围](LICENSE-SCOPE.md)。可运行 `python3 -m unittest discover -s tests -v` 执行离线服务与导出冒烟测试；测试仅使用隔离合成数据，不访问行情供应商。依赖外部行情供应商的完整刷新需要联网，不能用离线冒烟测试代替。
 
 请通过 [GitHub Issues](https://github.com/michalflowers245-alt/global-market-performance/issues) 提交问题，并注明操作系统、Python 版本、复现步骤和已脱敏的错误信息。不要上传行情缓存以外的个人或账户资料。
 

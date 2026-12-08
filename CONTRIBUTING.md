@@ -12,6 +12,6 @@
 2. 不提交生成的 JSON/CSV 快照、日志、缓存、密钥或本机数据文件。
 3. 不复制未确认授权的数据、图像、字体或第三方源码。
 4. 涉及数据口径时，说明数据源、时区、缺失值和计算方式。
-5. 本地至少运行 `python3 -m py_compile market_server.py` 与 `node --check market-chart.js`，并检查 `git diff --check`。
+5. 本地运行 `python3 -m unittest discover -s tests -v`、`python3 -m py_compile market_server.py`、`node --check market-chart.js`，并检查 `git diff --check`。测试使用合成数据，不请求外部行情接口。
 
 外部行情刷新依赖第三方服务，提交前不应把单次联网成功描述成稳定可用性保证。
